@@ -20,6 +20,9 @@ An analysis of eight years of hourly PM2.5 data from Delhi's monitoring stations
 | Worst day | 18 November 2024 (585.0 µg/m³ city-wide mean) |
 | November to January | 25.5% of days but 49.0% of total exposure |
 
+![Monthly PM2.5 Seasonality](charts/monthly_trend.png)
+![Top Polluted Stations](charts/station_ranking.png)
+
 ## Recommendations: Where and When to Act
 
 Based on the 2018 to 2025 evidence, enforcement and public health budgets should shift from year-round broad measures to targeted interventions:
@@ -87,20 +90,20 @@ Missing readings are kept as missing and never treated as zero.
 
 The database password is requested at run time and is never stored in the code.
 
-## Queries
+## Business Questions Answered (SQL Queries)
 
-| Query | Question |
-| --- | --- |
-| Q1 | How bad is it overall? |
-| Q2 | Which stations are worst? (ranked, 2023 to 2025) |
-| Q3 | Which months are worst? |
-| Q4 | Which hours are worst? (winter against monsoon) |
-| Q5 | Is it improving? (year-on-year change on the panel) |
-| Q6 | What did the lockdown show? |
-| Q7 | Does wind help? |
-| Q8 | Which days were worst? |
-| Q9 | Are bad days isolated? (7-day rolling mean) |
-| Q10 | How concentrated is the exposure? |
+| Query | Business / Policy Question | Decision Enabled |
+| --- | --- | --- |
+| Q1 | What share of station-days breach NAAQS (60 µg/m³) and WHO (15 µg/m³) compliance limits? | Establishes baseline regulatory non-compliance across the city |
+| Q2 | Which monitoring zones represent chronic pollution hotspots (2023 to 2025)? | Prioritizes inspection budgets and localized remediation to the top 5 stations |
+| Q3 | How does pollution load vary by month across the annual cycle? | Guides seasonal budgeting and pre-winter resource staging |
+| Q4 | At what hours of the day does PM2.5 peak in winter versus monsoon? | Optimizes heavy-vehicle entry windows, night patrols, and public health advisories |
+| Q5 | Is Delhi's air quality structurally improving on a consistent 25-station panel? | Evaluates long-term policy effectiveness without station-addition bias |
+| Q6 | How much did PM2.5 drop when traffic and industrial activity halted during the 2020 lockdown? | Benchmarks the maximum achievable reduction from local anthropogenic sources |
+| Q7 | How strongly do low wind speeds amplify winter PM2.5 concentrations? | Supports weather-linked early warning triggers before severe spikes hit |
+| Q8 | Which historical dates recorded extreme city-wide air emergencies? | Benchmarks worst-case hospital and emergency response capacity |
+| Q9 | Do severe pollution events occur as isolated spikes or multi-day episodes (7-day rolling mean)? | Determines whether short-term advisories or sustained multi-day bans are needed |
+| Q10 | What share of total annual exposure is concentrated in the peak winter months? | Quantifies the ROI of focusing enforcement on the Nov to Jan window |
 
 ## Limitations
 
