@@ -20,6 +20,15 @@ An analysis of eight years of hourly PM2.5 data from Delhi's monitoring stations
 | Worst day | 18 November 2024 (585.0 µg/m³ city-wide mean) |
 | November to January | 25.5% of days but 49.0% of total exposure |
 
+## Recommendations: Where and When to Act
+
+Based on the 2018 to 2025 evidence, enforcement and public health budgets should shift from year-round broad measures to targeted interventions:
+
+* **Target the Top 5 Industrial and Transit Hotspots (Where):** Concentrate permanent dust suppression, industrial emission audits, and mechanized road sweeping in **Anand Vihar, Jahangirpuri, Wazirpur, Bawana, and Mundka**, which consistently exceed 120 µg/m³ (more than 2x the national limit).
+* **Front-Load GRAP Resources into a 90-Day Window (When):** Because **November to January accounts for 49.0% of annual exposure** in just 25.5% of the year, pre-deploy Graded Response Action Plan (GRAP) enforcement teams by mid-October rather than reacting after AQI crosses severe thresholds.
+* **Enforce Nighttime Emission Controls (Time of Day):** Winter PM2.5 peaks between **22:00 and 23:00 (249.0 µg/m³)** due to nocturnal boundary-layer trapping and heavy commercial vehicle entry. Shifting heavy freight bans and biomass-burning patrols to evening/night hours targets the worst exposure window.
+* **Trigger Preemptive Alerts on Low-Wind Forecasts (Meteorology):** With winter PM2.5 jumping 50% in calm conditions (**234 µg/m³ under 0.5 m/s** vs. **156 µg/m³ at 2.5+ m/s**), municipal authorities should pair CPCB readings with 48-hour wind-speed forecasts to issue early school and construction advisories.
+
 ## Data
 
 - **Source:** Central Pollution Control Board (CPCB) hourly station exports, 2018 to 2025.
