@@ -20,8 +20,6 @@ An analysis of eight years of hourly PM2.5 data from Delhi's monitoring stations
 | Worst day | 18 November 2024 (585.0 µg/m³ city-wide mean) |
 | November to January | 25.5% of days but 49.0% of total exposure |
 
-![Monthly PM2.5 Seasonality](charts/monthly_trend.png)
-![Top Polluted Stations](charts/station_ranking.png)
 
 ## Recommendations: Where and When to Act
 
@@ -31,6 +29,39 @@ Based on the 2018 to 2025 evidence, enforcement and public health budgets should
 * **Front-Load GRAP Resources into a 90-Day Window (When):** Because **November to January accounts for 49.0% of annual exposure** in just 25.5% of the year, pre-deploy Graded Response Action Plan (GRAP) enforcement teams by mid-October rather than reacting after AQI crosses severe thresholds.
 * **Enforce Nighttime Emission Controls (Time of Day):** Winter PM2.5 peaks between **22:00 and 23:00 (249.0 µg/m³)** due to nocturnal boundary-layer trapping and heavy commercial vehicle entry. Shifting heavy freight bans and biomass-burning patrols to evening/night hours targets the worst exposure window.
 * **Trigger Preemptive Alerts on Low-Wind Forecasts (Meteorology):** With winter PM2.5 jumping 50% in calm conditions (**234 µg/m³ under 0.5 m/s** vs. **156 µg/m³ at 2.5+ m/s**), municipal authorities should pair CPCB readings with 48-hour wind-speed forecasts to issue early school and construction advisories.
+
+## Visual Highlights
+
+### Where to Act: Chronic Pollution Hotspots (2023 to 2025)
+![Station Ranking](charts/01_station_ranking.png)
+
+### When to Act: Seasonal & Hourly Exposure Peaks
+![Monthly PM2.5 Profile](charts/02_monthly_profile.png)
+![Hourly PM2.5 Profile](charts/03_hourly_profile.png)
+
+### Statistical Validation: 2020 Lockdown Impact (10,000-Iteration Bootstrap)
+![Lockdown Bootstrap](charts/09_lockdown_bootstrap.png)
+
+<details>
+<summary><b>View All Additional Charts (Yearly Trend, Wind Speed, Worst Days & Rolling Mean)</b></summary>
+
+#### Fixed 25-Station Panel Trend (2018 to 2025)
+![Yearly Change](charts/04_yearly_change.png)
+
+#### 2020 Lockdown Window Comparison
+![Lockdown Window](charts/05_lockdown_window.png)
+
+#### Impact of Wind Speed on Winter PM2.5
+![Wind Speed Impact](charts/06_wind_speed.png)
+
+#### Extreme Air Emergency Dates
+![Worst Days](charts/07_worst_days.png)
+
+#### Multi-Day Episode Persistence (7-Day Rolling Mean)
+![Rolling 7-Day Mean](charts/08_rolling_7day.png)
+
+</details>
+
 
 ## Data
 
