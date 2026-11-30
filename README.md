@@ -153,4 +153,6 @@ The database password is requested at run time and is never stored in the code.
 
 ## Data source and licence
 
-Data: Central Pollution Control Board (CPCB), Government of India. Check CPCB's terms before redistributing the raw files. Add a licence for your own code here (for example MIT).
+Data: Central Pollution Control Board (CPCB), Government of India. Check CPCB's terms before redistributing the raw files.
+
+Code in this repository is licensed under the [MIT License](LICENSE).
