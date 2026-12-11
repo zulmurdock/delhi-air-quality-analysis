@@ -113,6 +113,11 @@ Missing readings are kept as missing and never treated as zero.
         processed/
           delhi_aqi_2018_2025.csv combined output of load_data.py
       sql/                        schema, aqi_clean view, daily_pm25 table, queries Q1 to Q10
+      ├── powerbi/
+    │   ├── Delhi_AQI_Compliance.pbix        # 3-page Power BI executive dashboard & DAX star schema
+    │   ├── page1_executive_overview.png     # Page 1 export
+    │   ├── page2_pollutants_diurnal.png     # Page 2 export
+    │   └── page3_station_audit.png          # Page 3 export
       excel/                      exported query tables
       charts/                     PNG figures
       load_data.py
