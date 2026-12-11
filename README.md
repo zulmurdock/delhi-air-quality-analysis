@@ -4,6 +4,28 @@ An analysis of eight years of hourly PM2.5 data from Delhi's monitoring stations
 
 **Author:** Mohammadzulnoon Attar
 
+---
+
+## Interactive Power BI Executive Suite (3 Pages)
+
+Built on a conformed star schema over the `delhi_aqi` MySQL warehouse (`vw_daily_station_metrics`, `vw_hourly_diurnal_profile`, `Dim_Date`, and `stations`), featuring synced cross-page slicers (`Year`, `Season`, `Agency`, `8 Yr Panel`)[cite: 1, 2, 3]:
+
+### 1. Executive Overview — Regulatory Compliance & Seasonal Trajectory
+![Power BI Page 1 - Executive Overview](powerbi/page1_executive_overview.png)
+- **Top-Line Compliance KPIs:** Tracks **103.53 µg/m³** all-station mean PM2.5, **57.39%** all-station NAAQS breach rate (`61.4%` on ≥18-hour validated station-days), **6.44x** November-vs-August spike ratio, and **7,028** severe station-days (`>250 µg/m³`)[cite: 1].
+- **96-Month Trajectory & Annual Severity Bands:** Benchmarks monthly mean PM2.5 against the `60 µg/m³` CPCB 24-hour NAAQS limit and decomposes each year (`2018–2025`) across CPCB severity categories (`Good` to `Severe`)[cite: 1].
+
+### 2. Pollutants & Diurnal Dynamics — Traffic Trapping & Meteorology
+![Power BI Page 2 - Pollutants and Diurnal](powerbi/page2_pollutants_diurnal.png)
+- **Diurnal Rush-Hour & Nocturnal Trapping Profile:** Dual-axis comparison of hourly mean `NO₂` vs. `PM2.5`, isolating the `08:00–09:00` morning traffic bump, `14:00–16:00` boundary-layer ventilation trough, and `20:00–23:00` nocturnal inversion peak[cite: 2].
+- **Meteorological Stagnation & 96-Month Heatmap:** Maps wind speed (`m/s`) against `PM2.5` across Delhi's four meteorological seasons and visualizes month-by-year intensity from `2018` to `2025` (including the Spring 2020 lockdown dip to `45–58 µg/m³`)[cite: 2].
+
+### 3. Station Audit — Hotspot Ranking & Sensor Uptime Ledger
+![Power BI Page 3 - Station Audit](powerbi/page3_station_audit.png)
+- **36-Station Severity Ranking & Uptime Audit:** Ranks all 36 CAAQMS monitors (`Jahangirpuri` at `130.24 µg/m³` and `Anand Vihar` at `129.70 µg/m³` leading) alongside regulatory `Breach %`, `Severe Days`, and conditional `Uptime %` shading to distinguish genuine air-quality shifts from sensor downtime gaps (such as `Burari Crossing` at `66.0%` uptime).
+
+---
+
 ## Key findings
 
 | Finding | Result |
