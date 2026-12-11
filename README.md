@@ -1,3 +1,12 @@
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-Star%20Schema-0284C7?style=flat-square)
+![Data Scale](https://img.shields.io/badge/Observations-2.52M%20Rows-10B981?style=flat-square)
+![Stations](https://img.shields.io/badge/CAAQMS%20Monitors-36%20Stations-6366F1?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-64748B?style=flat-square)
+
+
 # Delhi Air Quality: Where and When to Act
 
 An end-to-end environmental data engineering, statistical validation, and Power BI analytics suite examining **eight years (2018–2025) of hourly air quality data** across **36 monitoring stations in Delhi** (`2,524,608` hourly observations). Built with **Python, MySQL, Excel, and Power BI**, it answers two policy questions—**where** in Delhi the air is worst, and **when** it is worst—so enforcement and public health budgets can target the right zones and windows.
